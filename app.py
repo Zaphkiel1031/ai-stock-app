@@ -177,4 +177,5 @@ def api_analyze_news(symbol):
 # 啟動伺服器
 # ────────────────────────────────────────────
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=2330, debug=True)
+    port = int(os.environ.get("PORT", 2330))
+    app.run(host="0.0.0.0", port=port, debug=True)
