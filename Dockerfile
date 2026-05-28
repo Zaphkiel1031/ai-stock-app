@@ -15,5 +15,6 @@ RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
+COPY . .
 
 CMD ["sh", "-c", "gunicorn app:app --bind 0.0.0.0:$PORT"]
